@@ -1,0 +1,11 @@
+# Données volumineuses (régénérables via scripts/prepare_raw_data.py)
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Docker / volumes locaux
+.env
